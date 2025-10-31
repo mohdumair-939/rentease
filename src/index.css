@@ -1,0 +1,95 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 222 47% 11%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 222 47% 11%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 222 47% 11%;
+
+    --primary: 185 84% 45%;
+    --primary-foreground: 0 0% 100%;
+    --primary-light: 185 84% 55%;
+    --primary-dark: 185 84% 35%;
+
+    --secondary: 35 91% 60%;
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 210 40% 96%;
+    --muted-foreground: 215 16% 47%;
+
+    --accent: 35 91% 60%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 214 32% 91%;
+    --input: 214 32% 91%;
+    --ring: 185 84% 45%;
+
+    --radius: 0.75rem;
+
+    --gradient-hero: linear-gradient(135deg, hsl(185 84% 45%), hsl(185 84% 65%));
+    --gradient-card: linear-gradient(to bottom, hsl(0 0% 100%), hsl(210 40% 98%));
+    --shadow-card: 0 4px 12px hsla(222 47% 11% / 0.08);
+    --shadow-hover: 0 8px 24px hsla(222 47% 11% / 0.12);
+  }
+
+  .dark {
+    --background: 222 47% 11%;
+    --foreground: 210 40% 98%;
+
+    --card: 222 47% 15%;
+    --card-foreground: 210 40% 98%;
+
+    --popover: 222 47% 15%;
+    --popover-foreground: 210 40% 98%;
+
+    --primary: 185 84% 55%;
+    --primary-foreground: 0 0% 100%;
+    --primary-light: 185 84% 65%;
+    --primary-dark: 185 84% 45%;
+
+    --secondary: 35 91% 65%;
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 217 33% 18%;
+    --muted-foreground: 215 20% 65%;
+
+    --accent: 35 91% 65%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 63% 31%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 217 33% 18%;
+    --input: 217 33% 18%;
+    --ring: 185 84% 55%;
+
+    --gradient-hero: linear-gradient(135deg, hsl(185 84% 35%), hsl(185 84% 55%));
+    --gradient-card: linear-gradient(to bottom, hsl(222 47% 15%), hsl(222 47% 18%));
+    --shadow-card: 0 4px 12px hsla(0 0% 0% / 0.3);
+    --shadow-hover: 0 8px 24px hsla(0 0% 0% / 0.4);
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
